@@ -8,6 +8,9 @@
 *.so
 *.dylib
 
+# build binaries
+bin/*
+
 # Test binary, built with `go test -c`
 *.test
 
